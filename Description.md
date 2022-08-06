@@ -1,6 +1,6 @@
 # Описание
 
-_**Jet-Fluids**_ - это аддон для 3D пакета _Blender 2.79_ (_https://www.blender.org/_), который добавляет новый симулятор жидкости (_https://github.com/doyubkim/fluid-engine-dev_).
+_**Jet-Fluids**_ - это аддон для 3D пакета _Blender_ (_https://www.blender.org/_), который добавляет новый симулятор жидкости (_https://github.com/doyubkim/fluid-engine-dev_).
 
 ## Ключевые особенности
 - просчёт частиц жидкости с помощью решателей FLIP, PIC, APIC.
